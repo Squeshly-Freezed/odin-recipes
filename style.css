@@ -1,0 +1,8 @@
+html{
+    font-family: Arial, sans-serif;
+    border: 2px solid black;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
