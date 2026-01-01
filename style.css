@@ -1,8 +1,69 @@
-html{
+body {
+    margin: 0px;
+    padding: 0px;
     font-family: Arial, sans-serif;
-    border: 2px solid black;
 }
 
 *, *::before, *::after {
     box-sizing: border-box;
+    border: 1px solid black;
+}
+
+#header1 {
+    background-color: #5A8F38;
+    padding: 1px;
+    box-shadow: 0px -3px 8px -1px #383838 inset;
+}
+
+#logo {
+    width: 100px;
+}
+
+#magnifying-glass {
+    width: 25px;
+    margin-bottom: -7px;
+}
+
+#navlist {
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+#navlist li{
+    flex: 1;
+}
+
+section {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+article {
+    padding: 20px;
+    flex: 1;
+}
+
+aside {
+    padding: 20px;
+    /* margin: 0 auto; */
+    /* flex: 1; */
+    display: flex;
+    flex-direction: column;
+    /* justify-content: end; */
+    /* justify-content: center; */
+}
+
+footer {
+    padding: 5px;
+    font-size: 10px;
+    background-color: #f1ffe7;
+}
+
+article li {
+    padding: 30px;
 }
